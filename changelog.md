@@ -1,3 +1,14 @@
+# Item Pool Switcher 1.2.4
+
+## Changelog:
+
+- added a page with links to my discord server and github issue page
+
+### Compatibility
+- Fetchr 5.4 Beta 3
+- Minecraft Java 26.3 Pre-Release 2
+
+
 # Item Pool Switcher 1.2.3
 
 ## Changelog:
